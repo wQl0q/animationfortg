@@ -1,11 +1,1 @@
-*{box-sizing:border-box}
-html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#050307;color:#fff}
-body{touch-action:manipulation;font-family:Arial,Helvetica,sans-serif}
-#scene{position:relative;width:100%;height:100%;height:100svh;overflow:hidden;background:radial-gradient(ellipse at 50% 52%,#17050d 0%,#09040a 43%,#030205 100%)}
-#heart{position:absolute;inset:0;width:100%;height:100%;display:block}
-.topline{position:absolute;z-index:2;top:5.5%;left:7%;font:10px/1.5 monospace;letter-spacing:.13em;color:#d64a72;text-shadow:0 0 12px #a00038}
-.topline span{color:#77717b;margin-left:7px}
-.heading{position:absolute;z-index:2;top:11%;left:0;right:0;text-align:center;font:10px Arial,sans-serif;letter-spacing:.38em;color:#c9a0b0;opacity:.82}
-.footer{position:absolute;z-index:2;bottom:8%;left:0;right:0;text-align:center;font:9px Arial,sans-serif;letter-spacing:.22em;color:#b8879b;opacity:.7}
-.tap{position:absolute;z-index:2;bottom:4%;left:0;right:0;text-align:center;font:8px Arial,sans-serif;letter-spacing:.18em;color:#76616d;opacity:.6}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#100817;color:#fff;font-family:Georgia,'Times New Roman',serif}body{touch-action:manipulation}#scene{position:relative;width:100%;height:100%;min-height:100svh;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#3b1238 0%,#1b0c24 43%,#100817 78%)}canvas{position:absolute;inset:0;width:100%;height:100%;display:block}.glow{position:absolute;width:70vw;height:70vw;max-width:620px;max-height:620px;left:50%;top:48%;transform:translate(-50%,-50%);border-radius:50%;background:#ff347d;filter:blur(100px);opacity:.12;pointer-events:none}.caption{position:absolute;z-index:2;left:0;right:0;top:8%;text-align:center;padding:0 20px;pointer-events:none;text-shadow:0 2px 24px #f25a9b66}.eyebrow{font:10px/1.5 Arial,sans-serif;letter-spacing:.42em;color:#ffc0d9;opacity:.8}h1{font-size:clamp(42px,11vw,72px);font-weight:400;letter-spacing:.025em;margin:8px 0 5px;color:#fff1f7}p{font-size:clamp(13px,3.5vw,17px);margin:0;color:#f5c5d8;opacity:.86}.hint{position:absolute;z-index:2;bottom:5%;left:0;right:0;text-align:center;font:10px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:#f4bdd2;opacity:.55;pointer-events:none}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
