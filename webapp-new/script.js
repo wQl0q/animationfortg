@@ -131,6 +131,7 @@ function initParticleIntro() {
 }
 function animateIntro() {
   requestAnimationFrame(animateIntro);
+  if (currentStage !== 'intro') return;
   const dt = Math.min(introClock.getDelta(), .04);
   introElapsed += dt;
   const t = introElapsed % 13.5;
