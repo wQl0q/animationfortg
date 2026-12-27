@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#050307">
+  <title>Любимость — секретное сообщение</title>
+  <link rel="stylesheet" href="./style.css?v=1">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <main id="app" data-stage="intro">
+    <section class="screen intro-screen">
+      <div class="intro-copy">
+        <div class="kicker">МАЛЕНЬКОЕ ЧУДО</div>
+        <h1>Любимость</h1>
+        <p>Ты — моё самое тёплое чувство</p>
+      </div>
+      <div class="intro-foot">СОБИРАЮ ДЛЯ ТЕБЯ НЕЧТО ОСОБЕННОЕ</div>
+    </section>
+
+    <section class="screen terminal-screen" aria-live="polite">
+      <div class="terminal">
+        <div class="terminal-line system-line" id="system-line"></div>
+        <div class="terminal-line status-line" id="status-line"></div>
+        <div class="secret-prompt" id="secret-prompt">
+          <p class="prompt-text">› Секретное сообщение для тебя, открой его</p>
+          <button class="secret-button" id="secret-button" type="button">
+            <span class="lock" aria-hidden="true">▣</span>
+            СЕКРЕТНОЕ СООБЩЕНИЕ
+          </button>
+          <p class="hint">(или просто нажми на кнопку)</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen message-screen">
+      <canvas id="words-canvas" aria-label="Сердце из слов «Я тебя люблю» на разных языках"></canvas>
+      <div class="message-caption">ОДНО ЧУВСТВО — МНОГО ЯЗЫКОВ</div>
+      <button class="replay-button" id="replay-button" type="button">↻ НАЧАТЬ СНОВА</button>
+    </section>
+  </main>
+  <script type="module" src="./script.js?v=1"></script>
+</body>
+</html>
